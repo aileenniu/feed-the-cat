@@ -1,0 +1,10 @@
+numpy
+pandas
+matplotlib
+torch
+pygame
+gymnasium
+imageio
+imageio-ffmpeg
+pillow
+jupyter

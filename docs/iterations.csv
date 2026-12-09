@@ -1,0 +1,6 @@
+,score,score_sd_over_seeds,bumps,val_acc
+v1: plain behavioral cloning,5.217,1.725,2.9,0.609
+v2: + drop frozen ticks,5.227,0.271,2.837,0.611
+v3: + mirror augmentation,17.563,1.687,1.64,0.657
+v4: + higher learning rate and dropout (lr 0.003 + dropout 0.1),23.53,0.91,1.825,0.686
+me (my rounds),9.7,,4.9,
